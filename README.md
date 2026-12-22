@@ -26,6 +26,22 @@ The notebook includes:
 
 [View Jupyter Notebook](euler.ipynb)
 
+## Numerical Methods
+
+### Forward Euler Method
+- Numerical solution of ordinary differential equations.
+- Applications to radiative transfer and thermal cooling.
+- Comparison with analytical solutions.
+
+### Runge-Kutta Methods
+- Fourth-order Runge-Kutta method (RK4).
+- Bogacki-Shampine embedded method (RK23).
+- Local error estimation.
+- Absolute and relative error tolerances.
+- Adaptive step-size control.
+- Application to radioactive decay.
+- Comparison with analytical solutions.
+
 ## Tools and Libraries
 
 - Python
